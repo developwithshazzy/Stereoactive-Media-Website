@@ -1,0 +1,583 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(24, 32, 41);
+}
+
+/* navbar section */
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 145px;
+    gap: 320px;
+}
+.navbar2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.navbar2 a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.nav-btn1{
+    background-color: rgb(41, 51, 64 ,0.9);
+    border-radius: 8px;
+    padding: 15px 20px;
+}
+
+.nav-btn2{
+    background-color: rgb(118, 67, 162);
+    border-radius: 8px;
+    padding: 15px 20px;
+}
+
+/* header section */
+.header{
+    height: 380px;
+    background: url(../imgs/header-bg.png);
+    background-position: center;
+    background-size: cover;
+    margin: 20px 70px;
+}
+.header-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 35px 20px;
+}
+.when{
+    width: 800px;
+    height: 300px;
+    background-color: #1F2934;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+.when:hover {
+    transform: scale(1.1);}
+.when-img{
+    height: 160px;
+    background: url(../imgs/when.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 15px;
+    border-radius: 8px;
+}
+.when h3{
+    font-size: 12px;
+    color: white;
+    font-weight: 500;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 20px;
+}
+.when h2{
+    font-size: 16px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    margin: 10px 20px;
+}
+.useless{
+    width: 800px;
+    height: 300px;
+    background-color: #1F2934;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+.useless:hover {
+    transform: scale(1.1);}
+.useless-img{
+    height: 160px;
+    background: url(../imgs/useless.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 15px;
+    border-radius: 8px;
+}
+.useless h3{
+    font-size: 14px;
+    color: white;
+    font-weight: 500;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 20px;
+}
+.useless h2{
+    font-size: 14px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    margin: 20px 20px;
+}
+.above{
+    width: 800px;
+    height: 300px;
+    background-color: #1F2934;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+.above:hover {
+    transform: scale(1.1);}
+.above-img{
+    height: 160px;
+    background: url(../imgs/above.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 15px;
+    border-radius: 8px;
+}
+.above h3{
+    font-size: 14px;
+    color: white;
+    font-weight: 500;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 20px;
+}
+.above h2{
+    font-size: 15px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    margin: 15px 20px;
+}
+.kind{
+    width: 800px;
+    height: 300px;
+    background-color: #1F2934;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+.kind:hover {
+    transform: scale(1.1);}
+.kind-img{
+    height: 160px;
+    background: url(../imgs/when.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 15px;
+    border-radius: 8px;
+}
+.kind h3{
+    font-size: 12px;
+    color: white;
+    font-weight: 500;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 20px;
+}
+.kind h2{
+    font-size: 16px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    margin: 15px 20px;
+}
+
+/* article section */
+.article{
+    display: grid;
+    grid-template-columns: 265px 265px 265px 265px;
+    column-gap: 20px;
+    row-gap: 20px;
+    padding: 30px 70px;
+}
+.useful{
+    grid-column-start: span 2;
+    height: 550px;
+    background-color: rgb(31, 41, 52);
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+.useful:hover {
+    transform: scale(1.1);}
+.useful-img{
+    height: 300px;
+    background: url(../imgs/volume.jpg);
+    background-position: center;
+    background-size: contain;
+    border-radius: 8px 8px 0 0;
+}
+.useful-content{
+    color: white;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+.useful-content a{
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    line-height: 60px;
+    margin-left: 15px;
+    background-color: rgb(41, 51, 64 ,0.9);
+}
+.useful-content h2{
+    margin: 20px 15px;
+}
+.useful-content p{
+    margin: 15px;
+}
+
+
+.matt{
+    height: 550px;
+    background-color: rgb(31, 41, 52);
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+.matt:hover {
+    transform: scale(1.1);}
+.matt-img{
+    height: 150px;
+    background: url(../imgs/matt.jpg);
+    background-position: center;
+    background-size: contain;
+    border-radius: 8px 8px 0 0;
+}
+.matt-content{
+    color: white;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+.matt-content a{
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    line-height: 150px;
+    margin-left: 15px;
+    background-color: rgb(41, 51, 64 ,0.9);
+}
+.matt-content h2{
+    margin: 30px 15px;
+}
+.matt-content p{
+    margin: 15px;
+}
+
+
+.kimmortal{
+    height: 550px;
+    background-color: rgb(31, 41, 52);
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+.kimmortal:hover {
+    transform: scale(1.1);}
+.kimmortal-img{
+    height: 150px;
+    background: url(../imgs/kimmortal.jpg);
+    background-position: center;
+    background-size: contain;
+    border-radius: 8px 8px 0 0;
+}
+.kimmortal-content{
+    color: white;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+.kimmortal-content a{
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    line-height: 250px;
+    margin-left: 15px;
+    background-color: rgb(41, 51, 64 ,0.9);
+}
+.kimmortal-content h2{
+    margin: 30px 15px;
+}
+.kimmortal-content p{
+    margin: 15px;
+}
+
+
+.presents{
+    height: 550px;
+    background-color: rgb(31, 41, 52);
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+.presents:hover {
+    transform: scale(1.1);}
+.presents-img{
+    height: 150px;
+    background: url(../imgs/presents.jpg);
+    background-position: center;
+    background-size: contain;
+    border-radius: 8px 8px 0 0;
+}
+.presents-content{
+    color: white;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+.presents-content a{
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    line-height: 125px;
+    margin-left: 15px;
+    background-color: rgb(41, 51, 64 ,0.9);
+}
+.presents-content h2{
+    margin: 30px 15px;
+}
+.presents-content p{
+    margin: 15px;
+}
+
+
+
+.pet{
+    height: 550px;
+    background-color: rgb(31, 41, 52);
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+.pet:hover {
+    transform: scale(1.1);}
+.pet-img{
+    height: 150px;
+    background: url(../imgs/pet.jpg);
+    background-position: center;
+    background-size: contain;
+    border-radius: 8px 8px 0 0;
+}
+.pet-content{
+    color: white;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+.pet-content a{
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    line-height: 230px;
+    margin-left: 15px;
+    background-color: rgb(41, 51, 64 ,0.9);
+}
+.pet-content h2{
+    margin: 30px 15px;
+}
+.pet-content p{
+    margin: 15px;
+}
+
+
+.lynchian{
+    height: 550px;
+    background-color: rgb(31, 41, 52);
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+.lynchian:hover {
+    transform: scale(1.1);}
+.lynchian-img{
+    height: 150px;
+    background: url(../imgs/lynchian.jpg);
+    background-position: center;
+    background-size: contain;
+    border-radius: 8px 8px 0 0;
+}
+.lynchian-content{
+    color: white;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+.lynchian-content a{
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    line-height: 275px;
+    margin-left: 15px;
+    background-color: rgb(41, 51, 64 ,0.9);
+}
+.lynchian-content h2{
+    margin: 30px 15px;
+}
+.lynchian-content p{
+    margin: 15px;
+}
+
+
+
+.volume{
+    height: 550px;
+    background-color: rgb(31, 41, 52);
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+.volume:hover {
+    transform: scale(1.1);}
+.volume-img{
+    height: 150px;
+    background: url(../imgs/useful.jpg);    
+    background-position: center;
+    background-size: contain;
+    border-radius: 8px 8px 0 0;
+}
+.volume-content{
+    color: white;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+}
+.volume-content a{
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    line-height: 110px;
+    margin-left: 15px;
+    background-color: rgb(41, 51, 64 ,0.9);
+}
+.volume-content h2{
+    margin: 30px 15px;
+}
+.volume-content p{
+    margin: 15px;
+}
+
+    /* subscribe section */
+.subscribe{
+    margin: 20px 70px;
+    border-radius: 8px;
+}
+.subscribe1{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 250px;
+    background-color: rgb(118, 67, 162);
+    border-radius: 8px 8px 0 0;
+}
+.subscribe1 h2{
+    color: white;
+    font-size: 45px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+}
+.sub-cnt{
+    display: flex;
+    gap: 5px;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.sub-cnt span{
+    color: white;
+    background-color: rgb(24, 32, 41);
+    padding: 20px;
+    border-radius: 7px 0 0 7px;
+}
+.sub-cnt a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(24, 32, 41);
+    padding: 20px;
+    border-radius: 0 7px 7px 0;
+}
+.article-btn{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.article-btn a{
+    text-decoration: none;
+    background-color: rgb(118, 67, 162);
+    font-size:20px;
+    margin-left: 850px;
+    padding: 30px 40px;
+    border-radius: 40px;
+    color: white;
+    font-weight: 700;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.subscribe2{
+    display: flex;
+    height: 250px;
+    background: url(../imgs/header-bg.png);
+    background-position: center;
+    background-size: cover;
+} 
+.subscribe-content h2{
+    background-color: rgb(24, 32, 41);
+    color: white;
+    width: 500px;
+    height: 100px;
+    margin: 50px 0 0 100px;
+    padding: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+    transition: transform 0.3s ease-in-out;
+}
+.subscribe-content h2:hover {
+    transform: scale(1.1);
+}
+
+
+/* footer section */
+.footer-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    gap: 200px;
+}
+.footer-logo img{
+   width: 150px; 
+}
+.footer-1{
+    width: 300px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.footer-1 p{
+    color: white;
+    margin-top: 20px;
+}
+.footer-icons{
+    color: white;
+    font-size: 25px;
+    line-height: 60px;
+}
+.footer-icons span{
+    margin-left: 10px;
+}
+.footer-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.footer-2 a{
+    text-decoration: none;
+    color: whitesmoke;
+    line-height: 40px;
+}
+.footer-2 div{
+    color: rgb(138, 40, 138);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 700;
+}
+
+
+
+
